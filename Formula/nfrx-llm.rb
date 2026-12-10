@@ -1,30 +1,30 @@
 class NfrxLlm < Formula
   desc "nfrx LLM worker"
   homepage "https://github.com/gaspardpetit/nfrx"
-  version "0.10.0"
+  version "0.10.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/gaspardpetit/nfrx/releases/download/v0.10.0/nfrx_darwin_arm64_v0.10.0.tar.gz"
-      sha256 "a8104d545c1d20555459e8b7f74cc0cf457d9e03377ce8b8ffff2bdf2be4ec63"
+      url "https://github.com/gaspardpetit/nfrx/releases/download/v0.10.1/nfrx_darwin_arm64_v0.10.1.tar.gz"
+      sha256 "ca80587992c1186f301b5966fbfeb7fe4ae6ea5af4216855b989f0e7d139dfa2"
     end
 
     on_intel do
-      url "https://github.com/gaspardpetit/nfrx/releases/download/v0.10.0/nfrx_darwin_amd64_v0.10.0.tar.gz"
-      sha256 "be025db2a7a9faff398d5bcadddd641858a9bac740b8927ceb69f523ee6657a7"
+      url "https://github.com/gaspardpetit/nfrx/releases/download/v0.10.1/nfrx_darwin_amd64_v0.10.1.tar.gz"
+      sha256 "350abc5d1a53e56f2c155574a5f279ce6745282d70099f0fa6d76d63fbee56cc"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/gaspardpetit/nfrx/releases/download/v0.10.0/nfrx_linux_arm64_v0.10.0.tar.gz"
-      sha256 "1296894d703a7ee55c9755e7fec04b69be191b058dc8c289b7cc1f0f694fe95a"
+      url "https://github.com/gaspardpetit/nfrx/releases/download/v0.10.1/nfrx_linux_arm64_v0.10.1.tar.gz"
+      sha256 "41f479da15b067a6988cefcbb9fbfc517179f6ed4429619b9cbc8d1c6ae78c71"
     end
 
     on_intel do
-      url "https://github.com/gaspardpetit/nfrx/releases/download/v0.10.0/nfrx_linux_amd64_v0.10.0.tar.gz"
-      sha256 "2475817a050a048caf16daf032e033e5297f284d229b17936513628680d7f7a4"
+      url "https://github.com/gaspardpetit/nfrx/releases/download/v0.10.1/nfrx_linux_amd64_v0.10.1.tar.gz"
+      sha256 "b6151f6375484e25a635d9f5acbbe8c557c84824108191dfbc401a7a6cfe4ce8"
     end
   end
 
