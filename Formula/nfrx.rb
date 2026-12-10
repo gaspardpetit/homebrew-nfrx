@@ -1,34 +1,35 @@
 class Nfrx < Formula
   desc "nfrx inference broker server"
   homepage "https://github.com/gaspardpetit/nfrx"
-  version "0.9.6"
+  version "0.10.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/gaspardpetit/nfrx/releases/download/v0.9.6/nfrx_darwin_arm64_v0.9.6.tar.gz"
-      sha256 "f62f8e45f2926b6ee763c9dab88f7b736bd5e4e08f90b1e9676e851fc2f5908a"
+      url "https://github.com/gaspardpetit/nfrx/releases/download/v0.10.0/nfrx_darwin_arm64_v0.10.0.tar.gz"
+      sha256 "a8104d545c1d20555459e8b7f74cc0cf457d9e03377ce8b8ffff2bdf2be4ec63"
     end
 
     on_intel do
-      url "https://github.com/gaspardpetit/nfrx/releases/download/v0.9.6/nfrx_darwin_amd64_v0.9.6.tar.gz"
-      sha256 "e42dc576d37913be20590cd75d24cd127fd43e11927ffbbafdf2e418af2e1610"
+      url "https://github.com/gaspardpetit/nfrx/releases/download/v0.10.0/nfrx_darwin_amd64_v0.10.0.tar.gz"
+      sha256 "be025db2a7a9faff398d5bcadddd641858a9bac740b8927ceb69f523ee6657a7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/gaspardpetit/nfrx/releases/download/v0.9.6/nfrx_linux_arm64_v0.9.6.tar.gz"
-      sha256 "7c6cf5ec01ac6ca4d117dc45251efc692505ea07bdf9e17a5d5319d669baa998"
+      url "https://github.com/gaspardpetit/nfrx/releases/download/v0.10.0/nfrx_linux_arm64_v0.10.0.tar.gz"
+      sha256 "1296894d703a7ee55c9755e7fec04b69be191b058dc8c289b7cc1f0f694fe95a"
     end
 
     on_intel do
-      url "https://github.com/gaspardpetit/nfrx/releases/download/v0.9.6/nfrx_linux_amd64_v0.9.6.tar.gz"
-      sha256 "919f935e0cd1f85021daa67ca586f43e51af862f432d7cef428fed594642b9b3"
+      url "https://github.com/gaspardpetit/nfrx/releases/download/v0.10.0/nfrx_linux_amd64_v0.10.0.tar.gz"
+      sha256 "2475817a050a048caf16daf032e033e5297f284d229b17936513628680d7f7a4"
     end
   end
 
   def install
+    chmod 0755, "nfrx"
     bin.install "nfrx"
   end
 
